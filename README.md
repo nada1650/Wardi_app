@@ -33,19 +33,19 @@ The app is built with **Flutter** and **GetX**, combining a clean layered archit
     <td align="center"><b>AI Stylist</b></td>
   </tr>
   <tr>
-    <td align="center"><img src="screenshots/home.png" alt="Home Screen" width="220" /></td>
-    <td align="center"><img src="screenshots/wardrobe.png" alt="Wardrobe Screen" width="220" /></td>
-    <td align="center"><img src="screenshots/ai_stylist.png" alt="AI Stylist" width="220" /></td>
+    <td align="center"><img src="screenshots/home.jpg" alt="Home Screen" width="220" /></td>
+    <td align="center"><img src="screenshots/wardrobe.jpg" alt="Wardrobe Screen" width="220" /></td>
+    <td align="center"><img src="screenshots/ai_stylist.jpg" alt="AI Stylist" width="220" /></td>
   </tr>
   <tr>
-    <td align="center"><b>Background Editor</b></td>
-    <td align="center"><b>Outfits & Calendar</b></td>
+    <td align="center"><b>Outfits</b></td>
+    <td align="center"><b>Calendar Planner</b></td>
     <td align="center"><b>Closet Analytics</b></td>
   </tr>
   <tr>
-    <td align="center"><img src="screenshots/editor.png" alt="Item Image Editor" width="220" /></td>
-    <td align="center"><img src="screenshots/outfits.png" alt="Outfits & Calendar" width="220" /></td>
-    <td align="center"><img src="screenshots/analytics.png" alt="Closet Analytics" width="220" /></td>
+    <td align="center"><img src="screenshots/outfits.jpg" alt="Outfits" width="220" /></td>
+    <td align="center"><img src="screenshots/calender.jpg" alt="Calendar Planner" width="220" /></td>
+    <td align="center"><img src="screenshots/analytics.jpg" alt="Closet Analytics" width="220" /></td>
   </tr>
 </table>
 
